@@ -1,0 +1,9 @@
+node_modules/
+.wwebjs_auth/
+.wwebjs_cache/
+.env
+*.log
+backup_*/
+.nexus/
+release/
+server-error.log

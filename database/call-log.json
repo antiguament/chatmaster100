@@ -1,0 +1,79 @@
+[
+  {
+    "id": 1783354474331,
+    "number": "128067972374647",
+    "type": "llamada",
+    "isVideo": false,
+    "timestamp": "2026-07-06T16:14:34.331Z"
+  },
+  {
+    "id": 1783348804792,
+    "number": "128067972374647",
+    "type": "llamada",
+    "isVideo": false,
+    "timestamp": "2026-07-06T14:40:04.792Z"
+  },
+  {
+    "id": 1783345986334,
+    "number": "61264151716012",
+    "type": "llamada",
+    "isVideo": false,
+    "timestamp": "2026-07-06T13:53:06.334Z"
+  },
+  {
+    "id": 1783345811938,
+    "number": "128067972374647",
+    "type": "llamada",
+    "isVideo": false,
+    "timestamp": "2026-07-06T13:50:11.938Z"
+  },
+  {
+    "id": 1783308029947,
+    "number": "61264151716012",
+    "type": "llamada",
+    "isVideo": false,
+    "timestamp": "2026-07-06T03:20:29.947Z"
+  },
+  {
+    "id": 1783307530022,
+    "number": "61264151716012",
+    "type": "llamada",
+    "isVideo": false,
+    "timestamp": "2026-07-06T03:12:10.022Z"
+  },
+  {
+    "id": 1783306478369,
+    "number": "229085586411698",
+    "type": "llamada",
+    "isVideo": false,
+    "timestamp": "2026-07-06T02:54:38.369Z"
+  },
+  {
+    "id": 1783306477936,
+    "number": "244929485905990",
+    "type": "llamada",
+    "isVideo": false,
+    "timestamp": "2026-07-06T02:54:37.936Z"
+  },
+  {
+    "id": 1783306477258,
+    "number": "128067972374647",
+    "type": "llamada",
+    "isVideo": false,
+    "timestamp": "2026-07-06T02:54:37.258Z"
+  },
+  {
+    "id": 1783306475775,
+    "number": "225799349227636",
+    "type": "llamada",
+    "isVideo": false,
+    "timestamp": "2026-07-06T02:54:35.775Z"
+  },
+  {
+    "id": 1783290017009,
+    "number": "225799349227636",
+    "type": "llamada",
+    "isVideo": false,
+    "timestamp": "2026-07-05T22:20:17.009Z"
+  }
+]
